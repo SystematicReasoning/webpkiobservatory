@@ -3317,7 +3317,7 @@
       "filed": "2026-09-05",
       "summary": "Sectigo: CP/CPS language involving extendedKeyUsage found to be subject to multiple interpretations",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-07] [ca-compliance] [policy-failure]"
+      "whiteboard": "[ca-compliance] [policy-failure]"
     },
     {
       "id": 2069640,
@@ -3359,7 +3359,7 @@
       "filed": "2026-10-02",
       "summary": "Sectigo: Certificates issued for sanctioned entities",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-07] [ca-compliance] [policy-failure]"
+      "whiteboard": "[ca-compliance] [policy-failure]"
     },
     {
       "id": 2078220,
@@ -3415,7 +3415,7 @@
       "filed": "2026-11-28",
       "summary": "Sectigo: code-signing problem report closed without action — subscriber signs flagged malware (Alabama Technology USA, LLC)",
       "self_reported": false,
-      "whiteboard": "[close as INVALID on 2026-12-07]"
+      "whiteboard": ""
     }
   ],
   "Internet Security Research Group": [
@@ -4712,6 +4712,13 @@
       "summary": "Actalis: S/MIME Individual-Validated certificates issued based on Enterprise RA records",
       "self_reported": false,
       "whiteboard": "[ca-compliance] [smime-misissuance]"
+    },
+    {
+      "id": 2102305,
+      "filed": "2026-12-07",
+      "summary": "Actalis: Failure to publish updated CRLs for AgID SubCAs",
+      "self_reported": false,
+      "whiteboard": ""
     }
   ],
   "certSIGN": [
@@ -7365,7 +7372,7 @@
       "filed": "2026-10-09",
       "summary": "TWCA: Non-critical basicConstraints in Delegated OCSP Responder Certificates",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-07] [ca-compliance] [ocsp-failure]"
+      "whiteboard": "[ca-compliance] [ocsp-failure]"
     },
     {
       "id": 2086949,
@@ -9411,7 +9418,7 @@
       "filed": "2026-09-25",
       "summary": "Telia: CRL signature algorithm property non-conformance for EC issuer key",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [crl-failure]"
+      "whiteboard": "[close on 2026-12-14] [ca-compliance] [crl-failure]"
     },
     {
       "id": 2085356,
@@ -9425,21 +9432,21 @@
       "filed": "2026-11-17",
       "summary": "Telia: S/MIME CP/CPS does not commit to certificate linting",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [policy-failure]"
+      "whiteboard": "[ca-compliance] [policy-failure] Next update 2026-12-30"
     },
     {
       "id": 2094283,
       "filed": "2026-11-17",
       "summary": "Telia: 2025 Audit Standard Audit Attestation has one certificate SHA256 with one lower-case character",
       "self_reported": true,
-      "whiteboard": "[ca-compliance]"
+      "whiteboard": "[close on 2026-12-14] [ca-compliance] [audit-failure]"
     },
     {
       "id": 2094285,
       "filed": "2026-11-17",
       "summary": "Telia: Incorrect OID and allowed encoding for subject:jurisdictionCountryName in TLS CP/CPS",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [policy-failure]"
+      "whiteboard": "[ca-compliance] [policy-failure] Next update 2026-12-30"
     },
     {
       "id": 2094286,
@@ -9447,6 +9454,13 @@
       "summary": "Telia: Late TLS CP/CPS update and disclosure of newly issued CA Certificate",
       "self_reported": true,
       "whiteboard": "[ca-compliance] [disclosure-failure]"
+    },
+    {
+      "id": 2102322,
+      "filed": "2026-12-07",
+      "summary": "Telia: Delayed revocation of CA certificate related to incident 2094286",
+      "self_reported": false,
+      "whiteboard": ""
     }
   ],
   "Government of Spain, Autoritat de Certificació de la Comunitat Valenciana (ACCV)": [
@@ -11237,7 +11251,7 @@
       "filed": "2026-09-11",
       "summary": "SSL.com: MPIC not performed for specific DCV path",
       "self_reported": false,
-      "whiteboard": "[ca-compliance] [dv-misissuance] Next update 2026-12-04"
+      "whiteboard": "[ca-compliance] [dv-misissuance] Next update 2026-12-31"
     },
     {
       "id": 2074980,
@@ -11251,21 +11265,21 @@
       "filed": "2026-09-28",
       "summary": "SSL.com: CRL URL typo in CRL URL disclosed to CCADB",
       "self_reported": false,
-      "whiteboard": "[ca-compliance] [disclosure-failure] Next update 2026-12-04 "
+      "whiteboard": "[close on 2026-12-13] [ca-compliance] [disclosure-failure]"
     },
     {
       "id": 2077599,
       "filed": "2026-10-02",
       "summary": "SSL.com: Inconsistent published CRL for one ICA",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [crl-failure] Next update 2026-12-04"
+      "whiteboard": "[ca-compliance] [crl-failure] Next update 2027-01-15"
     },
     {
       "id": 2081961,
       "filed": "2026-10-14",
       "summary": "SSL.com: Test websites for EV enabled Roots with non-EV certificates",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [policy-failure] Next update 2026-12-04"
+      "whiteboard": "[close on 2026-12-13] [ca-compliance] [policy-failure]"
     },
     {
       "id": 2085439,
@@ -11479,14 +11493,14 @@
       "filed": "2026-11-16",
       "summary": "Atos: OCSP response signatureAlgorithm without NULL parameters",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [ocsp-failure]"
+      "whiteboard": "[close on 2026-12-14] [ca-compliance] [ocsp-failure]"
     },
     {
       "id": 2093498,
       "filed": "2026-11-16",
       "summary": "Atos: cRLIssuer equal to the certificate's issuer",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [ca-misissuance]"
+      "whiteboard": "[ca-compliance] [ca-misissuance] Next update 2026-12-16"
     },
     {
       "id": 2093502,
