@@ -1750,28 +1750,35 @@
       "filed": "2026-12-02",
       "summary": "DigiCert: Failure to Report WebTrust Audit Findings Within the Required 72-Hour Timeframe",
       "self_reported": false,
-      "whiteboard": ""
+      "whiteboard": "[ca-compliance] [disclosure-failure]"
     },
     {
       "id": 2101748,
       "filed": "2026-12-04",
       "summary": "DigiCert: Audit - Vulnerability and penetration findings not remediated within CP/CPS timeframes",
       "self_reported": true,
-      "whiteboard": ""
+      "whiteboard": "[ca-compliance] [policy-failure]"
     },
     {
       "id": 2101749,
       "filed": "2026-12-04",
       "summary": "DigiCert: Audit - Document Signing certificate issued with validity period exceeding 39 months",
       "self_reported": true,
-      "whiteboard": ""
+      "whiteboard": "[ca-compliance] [audit-finding]"
     },
     {
       "id": 2101752,
       "filed": "2026-12-04",
       "summary": "DigiCert: Audit - CP/CPS language regarding CA key generation witnessing by a Qualified Auditor",
       "self_reported": true,
-      "whiteboard": ""
+      "whiteboard": "[ca-compliance] [policy-failure]"
+    },
+    {
+      "id": 2104140,
+      "filed": "2026-12-10",
+      "summary": "DigiCert: Status of the transition away from P-256 TLS CA keys [INFORMATION SHARING]",
+      "self_reported": true,
+      "whiteboard": "[ca-infosharing]"
     }
   ],
   "SwissSign AG": [
@@ -3416,6 +3423,13 @@
       "summary": "Sectigo: code-signing problem report closed without action — subscriber signs flagged malware (Alabama Technology USA, LLC)",
       "self_reported": false,
       "whiteboard": ""
+    },
+    {
+      "id": 2104145,
+      "filed": "2026-12-10",
+      "summary": "Sectigo: Status of the transition away from P-256 TLS CA keys [INFORMATION SHARING]",
+      "self_reported": true,
+      "whiteboard": "[ca-infosharing]"
     }
   ],
   "Internet Security Research Group": [
@@ -4718,21 +4732,21 @@
       "filed": "2026-12-07",
       "summary": "Actalis: Failure to publish updated CRLs for AgID SubCAs",
       "self_reported": false,
-      "whiteboard": ""
+      "whiteboard": "[ca-compliance] [crl-failure]"
     },
     {
       "id": 2103241,
       "filed": "2026-12-09",
       "summary": "Actalis: Incomplete DNSSEC validation in ACME http-01",
       "self_reported": false,
-      "whiteboard": ""
+      "whiteboard": "[ca-compliance] [dv-misissuance]"
     },
     {
       "id": 2103412,
       "filed": "2026-12-09",
       "summary": "Actalis: Delayed revocation of S/MIME Individual-Validated certificates",
       "self_reported": false,
-      "whiteboard": ""
+      "whiteboard": "[ca-compliance] [leaf-revocation-delay]"
     }
   ],
   "certSIGN": [
@@ -5382,6 +5396,13 @@
       "filed": "2026-12-04",
       "summary": "D-Trust: Certificate Problem Report pages intermittently unavailable during DDoS attack",
       "self_reported": false,
+      "whiteboard": "[ca-compliance] [uncategorized]"
+    },
+    {
+      "id": 2104035,
+      "filed": "2026-12-10",
+      "summary": "D-Trust: OCSP response not available within 15 minutes of issuance for one certificate",
+      "self_reported": false,
       "whiteboard": ""
     }
   ],
@@ -5496,7 +5517,7 @@
       "filed": "2026-11-15",
       "summary": "Disig: Reuse period discrepancy for DNS change method.",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [policy-failure]"
+      "whiteboard": "[ca-compliance] [policy-failure] Next update 2027-01-31"
     },
     {
       "id": 2093076,
@@ -6447,7 +6468,7 @@
       "filed": "2026-11-19",
       "summary": "IdenTrust: TLS certificate DBA Name inclusion not formatted correctly",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [uncategorized]"
+      "whiteboard": "[ca-compliance] [uncategorized] Next update 2026-12-31"
     },
     {
       "id": 2095302,
@@ -6590,6 +6611,13 @@
       "summary": "Microsec: Insufficent support for \"unspecified (0)\" revocation reason",
       "self_reported": true,
       "whiteboard": "[close on 2026-11-23] [ca-compliance] [crl-failure] [policy-failure]"
+    },
+    {
+      "id": 2104143,
+      "filed": "2026-12-10",
+      "summary": "Microsec: Status of the transition away from P-256 TLS CA keys [INFORMATION SHARING]",
+      "self_reported": true,
+      "whiteboard": "[ca-infosharing]"
     }
   ],
   "Netlock": [
@@ -8342,6 +8370,13 @@
       "summary": "Amazon Trust Services: EV Root Test Web Pages Serve Non-EV (DV) Certificates",
       "self_reported": true,
       "whiteboard": "[ca-compliance] [policy-failure]"
+    },
+    {
+      "id": 2104139,
+      "filed": "2026-12-10",
+      "summary": "Amazon Trust Services: Status of the transition away from P-256 TLS CA keys [INFORMATION SHARING]",
+      "self_reported": true,
+      "whiteboard": "[ca-infosharing]"
     }
   ],
   "Asseco Data Systems S.A.": [
@@ -8777,7 +8812,7 @@
       "filed": "2026-12-01",
       "summary": "Asseco DS / Certum: OCSP responders accept nonce value longer than 32 octets",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [ocsp-failure]"
+      "whiteboard": "[close as INVALID on 2026-12-17] [ca-compliance] [ocsp-failure]"
     }
   ],
   "Microsoft Corporation": [
@@ -9474,7 +9509,7 @@
       "filed": "2026-12-07",
       "summary": "Telia: Delayed revocation of CA certificate related to incident 2094286",
       "self_reported": false,
-      "whiteboard": ""
+      "whiteboard": "[ca-compliance] [ca-revocation-delay]"
     }
   ],
   "Government of Spain, Autoritat de Certificació de la Comunitat Valenciana (ACCV)": [
@@ -10299,6 +10334,13 @@
       "summary": "Google Trust Services: Challenges validated past expiry",
       "self_reported": false,
       "whiteboard": "[ca-compliance] [dv-misissuance] Next update 2027-01-14"
+    },
+    {
+      "id": 2104141,
+      "filed": "2026-12-10",
+      "summary": "Google Trust Services: Status of the transition away from P-256 TLS CA keys [INFORMATION SHARING]",
+      "self_reported": true,
+      "whiteboard": "[ca-infosharing]"
     }
   ],
   "China Financial Certification Authority (CFCA)": [
@@ -11314,7 +11356,7 @@
       "filed": "2026-11-18",
       "summary": "SSL.com: OCSP responses served more than four days after thisUpdate",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [ocsp-failure]"
+      "whiteboard": "[ca-compliance] [ocsp-failure] Next update 2026-12-18"
     },
     {
       "id": 2096692,
@@ -11322,6 +11364,13 @@
       "summary": "SSL.com: Certificate serial numbers generated from time-seeded PRNG with insufficient entropy",
       "self_reported": true,
       "whiteboard": "[ca-compliance]"
+    },
+    {
+      "id": 2104147,
+      "filed": "2026-12-10",
+      "summary": "SSL.com: Status of the transition away from P-256 TLS CA keys [INFORMATION SHARING]",
+      "self_reported": true,
+      "whiteboard": "[ca-infosharing]"
     }
   ],
   "Buypass": [
@@ -11442,7 +11491,7 @@
       "filed": "2026-11-04",
       "summary": "Buypass: cRLNumber reused across Root CA CRLs",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [crl-failure] Next update 2026-12-08"
+      "whiteboard": "[ca-compliance] [crl-failure]"
     }
   ],
   "Eviden": [
@@ -11493,7 +11542,7 @@
       "filed": "2026-10-26",
       "summary": "Atos: OCSP Responder certificate contains subjectAltName extension",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [policy-failure] Next update 2026-12-16"
+      "whiteboard": "[close on 2026-12-17] [ca-compliance] [policy-failure]"
     },
     {
       "id": 2088047,
@@ -12164,6 +12213,13 @@
       "summary": "iTrusChina: OCSP Response InternalError for SHA-1 CertID Requests",
       "self_reported": true,
       "whiteboard": "[ca-compliance] [ocsp-failure]"
+    },
+    {
+      "id": 2104142,
+      "filed": "2026-12-10",
+      "summary": "iTrusChina: Status of the transition away from P-256 TLS CA keys [INFORMATION SHARING]",
+      "self_reported": true,
+      "whiteboard": "[ca-infosharing]"
     }
   ],
   "Certainly LLC": [
@@ -12959,6 +13015,13 @@
       "summary": "OISTE: Specific test websites for EV not listed in CCADB",
       "self_reported": true,
       "whiteboard": "[ca-compliance] [disclosure-failure]"
+    },
+    {
+      "id": 2104144,
+      "filed": "2026-12-10",
+      "summary": "OISTE: Status of the transition away from P-256 TLS CA keys [INFORMATION SHARING]",
+      "self_reported": true,
+      "whiteboard": "[ca-infosharing]"
     }
   ]
 }

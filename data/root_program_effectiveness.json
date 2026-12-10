@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T20:14:01.236774+00:00",
-    "bugs_total": 2170,
-    "bugs_with_comments": 2170,
-    "total_comments_raw": 26369,
-    "total_comments_analyzed": 6238,
+    "generated_at": "2026-12-10T22:13:13.128966+00:00",
+    "bugs_total": 2179,
+    "bugs_with_comments": 2179,
+    "total_comments_raw": 26421,
+    "total_comments_analyzed": 6247,
     "pipeline_version": "0.5",
     "note": "total_comments_analyzed = non-empty, non-bot comments. admin_comments filtered by LLM classification (short acks, boilerplate notices, tracking bug openers). Coverage = bugs_oversight/total_bugs. Substantive = bugs_technical_oversight/total_bugs."
   },
@@ -119,20 +119,20 @@
     },
     {
       "y": 2026,
-      "chrome": 0,
+      "chrome": 8,
       "mozilla": 2,
       "apple": 10,
       "microsoft": 14,
-      "other": 527,
-      "total": 553
+      "other": 528,
+      "total": 562
     }
   ],
   "bug_creation_totals": {
-    "chrome": 64,
+    "chrome": 72,
     "mozilla": 271,
     "apple": 28,
     "microsoft": 33,
-    "other": 1774
+    "other": 1775
   },
   "bug_creation_samples": {
     "mozilla": [
@@ -349,9 +349,9 @@
       "external_researcher": 340,
       "unknown": 468,
       "community": 282,
-      "self_detected": 658,
+      "self_detected": 659,
       "audit": 147,
-      "root_program": 87
+      "root_program": 95
     },
     "by_year": [
       {
@@ -476,18 +476,18 @@
       },
       {
         "y": 2026,
-        "self_detected": 362,
+        "self_detected": 363,
         "external_researcher": 53,
-        "root_program": 30,
+        "root_program": 38,
         "community": 22,
         "audit": 39,
         "unknown": 45,
-        "total": 551
+        "total": 560
       }
     ],
-    "classified_bugs": 1982,
+    "classified_bugs": 1991,
     "excluded_distrusted": 188,
-    "corpus_note": "1982 bugs classified (excludes 188 distrusted-CA bugs). Corpus is larger than the 1,428-incident count in incidents.json because discovery classification runs on all non-distrusted bugs_raw entries, including ~75 sub-operator naming variants (e.g. 'DigiCert / ABB') that incidents.py normalizes into parent CA counts."
+    "corpus_note": "1991 bugs classified (excludes 188 distrusted-CA bugs). Corpus is larger than the 1,428-incident count in incidents.json because discovery classification runs on all non-distrusted bugs_raw entries, including ~75 sub-operator naming variants (e.g. 'DigiCert / ABB') that incidents.py normalizes into parent CA counts."
   },
   "oversight_by_year": [
     {
@@ -576,8 +576,8 @@
     },
     {
       "y": 2026,
-      "chrome": 36,
-      "mozilla": 18,
+      "chrome": 43,
+      "mozilla": 19,
       "apple": 14,
       "microsoft": 0
     }
@@ -681,45 +681,45 @@
     },
     {
       "y": 2026,
-      "total_bugs": 553,
-      "chrome": 6.5,
-      "mozilla": 3.3,
+      "total_bugs": 562,
+      "chrome": 7.7,
+      "mozilla": 3.4,
       "apple": 2.5,
       "microsoft": 0.0
     }
   ],
   "program_comment_summary": {
     "chrome": {
-      "total_comments": 2152,
-      "substantive_comments": 2152,
+      "total_comments": 2160,
+      "substantive_comments": 2160,
       "workflow_events": 0,
       "admin_comments": 128,
-      "oversight_comments": 1964,
-      "recent_oversight_comments": 673,
+      "oversight_comments": 1971,
+      "recent_oversight_comments": 680,
       "technical_oversight_comments": 620,
       "recent_technical_oversight_comments": 216,
-      "self_incident_comments": 60,
-      "recent_self_incident_comments": 30,
-      "bugs_engaged": 761,
-      "bugs_oversight": 745,
-      "recent_bugs_oversight": 306,
+      "self_incident_comments": 61,
+      "recent_self_incident_comments": 31,
+      "bugs_engaged": 769,
+      "bugs_oversight": 752,
+      "recent_bugs_oversight": 313,
       "bugs_technical_oversight": 296,
       "recent_bugs_technical_oversight": 115
     },
     "mozilla": {
-      "total_comments": 3289,
-      "substantive_comments": 3288,
+      "total_comments": 3290,
+      "substantive_comments": 3289,
       "workflow_events": 1,
       "admin_comments": 1471,
-      "oversight_comments": 1817,
-      "recent_oversight_comments": 454,
+      "oversight_comments": 1818,
+      "recent_oversight_comments": 455,
       "technical_oversight_comments": 457,
       "recent_technical_oversight_comments": 81,
       "self_incident_comments": 0,
       "recent_self_incident_comments": 0,
-      "bugs_engaged": 825,
-      "bugs_oversight": 825,
-      "recent_bugs_oversight": 280,
+      "bugs_engaged": 826,
+      "bugs_oversight": 826,
+      "recent_bugs_oversight": 281,
       "bugs_technical_oversight": 252,
       "recent_bugs_technical_oversight": 50
     },
@@ -760,7 +760,7 @@
   },
   "oversight_concentration": {
     "chrome": {
-      "total_oversight_comments": 1964,
+      "total_oversight_comments": 1971,
       "unique_contributors": 6,
       "top_contributor_pct": 85,
       "top_3_contributors_pct": 97,
@@ -775,8 +775,8 @@
         },
         {
           "email": "c******************@google.com",
-          "comments": 127,
-          "pct": 6
+          "comments": 134,
+          "pct": 7
         },
         {
           "email": "r**********@google.com",
@@ -796,7 +796,7 @@
       ]
     },
     "mozilla": {
-      "total_oversight_comments": 1817,
+      "total_oversight_comments": 1818,
       "unique_contributors": 11,
       "top_contributor_pct": 47,
       "top_3_contributors_pct": 90,
@@ -811,7 +811,7 @@
         },
         {
           "email": "b******@mozilla.com",
-          "comments": 620,
+          "comments": 621,
           "pct": 34
         },
         {
@@ -1350,9 +1350,9 @@
     },
     {
       "quarter": "2026-Q4",
-      "chrome_comments": 17,
+      "chrome_comments": 24,
       "chrome_people": 1,
-      "mozilla_comments": 12,
+      "mozilla_comments": 13,
       "mozilla_people": 3,
       "apple_comments": 0,
       "apple_people": 0,
@@ -1360,9 +1360,9 @@
       "microsoft_people": 0
     }
   ],
-  "bugs_analyzed": 2170,
-  "total_comments": 26369,
-  "substantive_comments": 6238,
+  "bugs_analyzed": 2179,
+  "total_comments": 26421,
+  "substantive_comments": 6247,
   "sample_pct": 100,
   "enforcement": {
     "chrome": {
@@ -2918,7 +2918,7 @@
         "bug": 1348774,
         "ca": "Thailand National Root CAs - G2 and G3",
         "filed": "2017-03-20",
-        "days_waiting": 3551,
+        "days_waiting": 3552,
         "stage": "verifying",
         "request_type": "existing_ca"
       },
@@ -2926,7 +2926,7 @@
         "bug": 1449941,
         "ca": "Fina Root CA certificate",
         "filed": "2018-03-29",
-        "days_waiting": 3177,
+        "days_waiting": 3178,
         "stage": "unknown",
         "request_type": "new_org"
       },
@@ -2934,7 +2934,7 @@
         "bug": 1532206,
         "ca": "MSC Trustgate root certificate(s)",
         "filed": "2019-03-04",
-        "days_waiting": 2837,
+        "days_waiting": 2838,
         "stage": "verifying",
         "request_type": "new_org"
       },
@@ -2942,7 +2942,7 @@
         "bug": 1602415,
         "ca": "PostSignum Root QCA 4 and PostSignum Root QCA ECC R1",
         "filed": "2019-12-09",
-        "days_waiting": 2557,
+        "days_waiting": 2558,
         "stage": "verifying",
         "request_type": "existing_ca"
       },
@@ -2950,7 +2950,7 @@
         "bug": 1674669,
         "ca": "Autoridade Certificadora Raiz Brasileira root certificate",
         "filed": "2020-11-01",
-        "days_waiting": 2229,
+        "days_waiting": 2230,
         "stage": "unknown",
         "request_type": "existing_ca"
       },
@@ -2958,7 +2958,7 @@
         "bug": 1707136,
         "ca": "GSE SMIME Roots to Mozilla root store",
         "filed": "2021-04-23",
-        "days_waiting": 2056,
+        "days_waiting": 2057,
         "stage": "unknown",
         "request_type": "new_org"
       },
@@ -2966,7 +2966,7 @@
         "bug": 1845081,
         "ca": "MOIS SSL Root CA",
         "filed": "2023-07-24",
-        "days_waiting": 1234,
+        "days_waiting": 1235,
         "stage": "unknown",
         "request_type": "new_org"
       },
@@ -2974,7 +2974,7 @@
         "bug": 1870013,
         "ca": "Saudi National SSL root CA",
         "filed": "2023-12-14",
-        "days_waiting": 1091,
+        "days_waiting": 1092,
         "stage": "initial",
         "request_type": "existing_ca"
       },
@@ -2982,7 +2982,7 @@
         "bug": 1883983,
         "ca": "SOLUTI GLOBAL ROOT CA",
         "filed": "2024-03-06",
-        "days_waiting": 1008,
+        "days_waiting": 1009,
         "stage": "initial",
         "request_type": "new_org"
       },
@@ -2990,7 +2990,7 @@
         "bug": 1889859,
         "ca": "emSign Single-purpose Root CA Certificates",
         "filed": "2024-04-05",
-        "days_waiting": 978,
+        "days_waiting": 979,
         "stage": "unknown",
         "request_type": "new_org"
       },
@@ -2998,7 +2998,7 @@
         "bug": 1938884,
         "ca": "NAVER Cloud Trust Services Root Certificates",
         "filed": "2024-12-23",
-        "days_waiting": 716,
+        "days_waiting": 717,
         "stage": "verifying",
         "request_type": "existing_ca"
       },
@@ -3006,7 +3006,7 @@
         "bug": 1948085,
         "ca": "Amazon EU Roots: RSA 2048 EU M1, ECDSA 256 EU M1, and ECDSA ",
         "filed": "2025-02-13",
-        "days_waiting": 664,
+        "days_waiting": 665,
         "stage": "verifying",
         "request_type": "existing_ca"
       },
@@ -3014,7 +3014,7 @@
         "bug": 1960408,
         "ca": "IdenTrust single purpose roots",
         "filed": "2025-04-14",
-        "days_waiting": 604,
+        "days_waiting": 605,
         "stage": "unknown",
         "request_type": "existing_ca"
       },
@@ -3022,7 +3022,7 @@
         "bug": 1978904,
         "ca": "NETLOCK's S/MIME & TLS Root",
         "filed": "2025-07-23",
-        "days_waiting": 504,
+        "days_waiting": 505,
         "stage": "initial",
         "request_type": "new_org"
       },
@@ -3030,7 +3030,7 @@
         "bug": 1983217,
         "ca": "Aretiico Group PLC and Aretiico Inc root certificates to Moz",
         "filed": "2025-08-15",
-        "days_waiting": 481,
+        "days_waiting": 482,
         "stage": "initial",
         "request_type": "existing_ca"
       },
@@ -3038,7 +3038,7 @@
         "bug": 1988341,
         "ca": "ACCV ROOT RSA TLS 2024 and ACCV ROOT ECC TLS 2024 root certi",
         "filed": "2025-09-12",
-        "days_waiting": 453,
+        "days_waiting": 454,
         "stage": "verifying",
         "request_type": "new_org"
       },
@@ -3046,7 +3046,7 @@
         "bug": 1988361,
         "ca": "SHECA Single-purpose Root CA Certificates",
         "filed": "2025-09-12",
-        "days_waiting": 453,
+        "days_waiting": 454,
         "stage": "verifying",
         "request_type": "new_org"
       },
@@ -3054,7 +3054,7 @@
         "bug": 1990213,
         "ca": "certSIGN Root CA G4 root certificate",
         "filed": "2025-09-23",
-        "days_waiting": 442,
+        "days_waiting": 443,
         "stage": "verifying",
         "request_type": "existing_ca"
       },
@@ -3062,7 +3062,7 @@
         "bug": 1992971,
         "ca": "Actalis TLS Root CAs 2025 and Actalis SMIME Root CAs 2025",
         "filed": "2025-10-07",
-        "days_waiting": 428,
+        "days_waiting": 429,
         "stage": "unknown",
         "request_type": "existing_ca"
       },
@@ -3070,7 +3070,7 @@
         "bug": 2001274,
         "ca": "Cybertrust Japan Root CA Cybertrust iTrust TLS ECCP384 Root ",
         "filed": "2025-11-20",
-        "days_waiting": 384,
+        "days_waiting": 385,
         "stage": "verifying",
         "request_type": "existing_ca"
       },
@@ -3078,7 +3078,7 @@
         "bug": 2001275,
         "ca": "Cybertrust Japan Root CA Cybertrust iTrust TLS RSA4096 Root ",
         "filed": "2025-11-20",
-        "days_waiting": 384,
+        "days_waiting": 385,
         "stage": "verifying",
         "request_type": "existing_ca"
       },
@@ -3086,7 +3086,7 @@
         "bug": 2007765,
         "ca": "Chunghwa Telecom CHT TrustRoot CA",
         "filed": "2025-12-26",
-        "days_waiting": 348,
+        "days_waiting": 349,
         "stage": "verifying",
         "request_type": "existing_ca"
       },
@@ -3094,7 +3094,7 @@
         "bug": 2011714,
         "ca": "\"OATI webCARES Server Root CA\" to the Mozilla Root CA Progra",
         "filed": "2026-01-21",
-        "days_waiting": 322,
+        "days_waiting": 323,
         "stage": "initial",
         "request_type": "new_org"
       },
@@ -3102,7 +3102,7 @@
         "bug": 2031847,
         "ca": "FNMT TLS RSA Root Certificate SERVIDORES SEGUROS G2R",
         "filed": "2026-04-14",
-        "days_waiting": 239,
+        "days_waiting": 240,
         "stage": "initial",
         "request_type": "new_org"
       },
@@ -3110,7 +3110,7 @@
         "bug": 2033449,
         "ca": "A-Trust SMIME Root",
         "filed": "2026-04-20",
-        "days_waiting": 233,
+        "days_waiting": 234,
         "stage": "verifying",
         "request_type": "existing_ca"
       },
@@ -3118,7 +3118,7 @@
         "bug": 2033676,
         "ca": "National Certification Authority of Sri Lanka TLS Root CA - ",
         "filed": "2026-04-21",
-        "days_waiting": 232,
+        "days_waiting": 233,
         "stage": "initial",
         "request_type": "new_org"
       },
@@ -3126,7 +3126,7 @@
         "bug": 2033815,
         "ca": "Disig new S/MIME & TLS Roots",
         "filed": "2026-04-21",
-        "days_waiting": 232,
+        "days_waiting": 233,
         "stage": "verifying",
         "request_type": "new_org"
       },
@@ -3134,7 +3134,7 @@
         "bug": 2035858,
         "ca": "GoDaddy and Starfield TLS R1 Root Certificates",
         "filed": "2026-04-29",
-        "days_waiting": 224,
+        "days_waiting": 225,
         "stage": "unknown",
         "request_type": "existing_ca"
       },
@@ -3142,7 +3142,7 @@
         "bug": 2037054,
         "ca": "Certum TLS RSA Root CA and Certum TLS ECC Root CA",
         "filed": "2026-05-05",
-        "days_waiting": 218,
+        "days_waiting": 219,
         "stage": "unknown",
         "request_type": "new_org"
       },
@@ -3150,7 +3150,7 @@
         "bug": 2046825,
         "ca": "KIR single-purpose TLS and SMIME Root CA's",
         "filed": "2026-06-11",
-        "days_waiting": 181,
+        "days_waiting": 182,
         "stage": "verifying",
         "request_type": "new_org"
       },
@@ -3158,7 +3158,7 @@
         "bug": 2059382,
         "ca": "Microsec \"e-Szigno RSA TLS Root CA 2025\" and \"e-Szigno SMIME",
         "filed": "2026-07-30",
-        "days_waiting": 132,
+        "days_waiting": 133,
         "stage": "initial",
         "request_type": "existing_ca"
       },
@@ -3166,7 +3166,7 @@
         "bug": 2074675,
         "ca": "ISRG Root Certificates",
         "filed": "2026-09-22",
-        "days_waiting": 78,
+        "days_waiting": 79,
         "stage": "unknown",
         "request_type": "new_org"
       }
@@ -3443,14 +3443,14 @@
       "median_days": 624,
       "mean_days": 654,
       "max_days": 1626,
-      "longest_pending_days": 3551,
+      "longest_pending_days": 3552,
       "new_org": {
         "count": 6,
         "median_days": 700,
         "mean_days": 772,
         "max_days": 1053,
         "pending_count": 16,
-        "longest_pending_days": 3177
+        "longest_pending_days": 3178
       },
       "existing_ca": {
         "count": 27,
@@ -3458,7 +3458,7 @@
         "mean_days": 627,
         "max_days": 1626,
         "pending_count": 16,
-        "longest_pending_days": 3551
+        "longest_pending_days": 3552
       }
     },
     "note": "Mozilla only \u2014 only root program with a fully public inclusion pipeline (Bugzilla)."
