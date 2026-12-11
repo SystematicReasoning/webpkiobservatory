@@ -355,7 +355,7 @@
       "filed": "2026-10-08",
       "summary": "GoDaddy: Certificate Issuance Using Previously Compromised Private Key",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-11] [ca-compliance] [dv-misissuance]"
+      "whiteboard": "[ca-compliance] [dv-misissuance]"
     },
     {
       "id": 2082703,
@@ -1708,7 +1708,7 @@
       "filed": "2026-10-21",
       "summary": "DigiCert: Unauthorized access to business system",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [policy-failure]"
+      "whiteboard": "[close on 2026-12-18] [ca-compliance] [policy-failure]"
     },
     {
       "id": 2085495,
@@ -2305,7 +2305,7 @@
       "filed": "2026-11-26",
       "summary": "SwissSign: OCSP responder does not reject nonces with more than 32 octets",
       "self_reported": true,
-      "whiteboard": "[close as INVALID on 2026-12-11] [ca-compliance]"
+      "whiteboard": "[ca-compliance]"
     }
   ],
   "Izenpe S.A.": [
@@ -2503,14 +2503,14 @@
       "filed": "2026-10-29",
       "summary": "IZENPE: network communication outage",
       "self_reported": true,
-      "whiteboard": "[ca-compliance] [crl-failure] [ocsp-failure]"
+      "whiteboard": "[ca-compliance] [crl-failure] [ocsp-failure] Next update 2027-01-22"
     },
     {
       "id": 2093116,
       "filed": "2026-11-15",
       "summary": "IZENPE: CP/CPS inaccuracy",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-11] [ca-compliance] [policy-failure]"
+      "whiteboard": "[ca-compliance] [policy-failure]"
     },
     {
       "id": 2097015,
@@ -4690,7 +4690,7 @@
       "filed": "2026-09-25",
       "summary": "Actalis: Incorrect Revocation dates in CRL entries",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-11] [ca-compliance] [crl-failure]"
+      "whiteboard": "[ca-compliance] [crl-failure]"
     },
     {
       "id": 2077464,
@@ -5524,7 +5524,7 @@
       "filed": "2026-11-15",
       "summary": "Disig: The CP/CPS effective date was not updated within 14 days.",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-11] [ca-compliance] [disclosure-failure]"
+      "whiteboard": "[ca-compliance] [disclosure-failure]"
     },
     {
       "id": 2095101,
@@ -7294,6 +7294,13 @@
       "summary": "SECOM: Predictable subscriber certificate serial numbers due to time-dependent seeding of SHA1PRNG",
       "self_reported": false,
       "whiteboard": "[close on 2026-12-15] [ca-compliance] [policy-failure]"
+    },
+    {
+      "id": 2104473,
+      "filed": "2026-12-11",
+      "summary": "SECOM: Delayed revocation of TLS and S/MIME subscriber certificates with predictable serial numbers Bug #2096366",
+      "self_reported": false,
+      "whiteboard": "[ca-compliance] [leaf-revocation-delay]"
     }
   ],
   "Taiwan-CA Inc. (TWCA)": [
@@ -7456,14 +7463,14 @@
       "filed": "2026-11-17",
       "summary": "TWCA: OCSP responses for newly revoked subscriber certificates omitted nextUpdate",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-11] [ca-compliance] [ocsp-failure]"
+      "whiteboard": "[ca-compliance] [ocsp-failure]"
     },
     {
       "id": 2093971,
       "filed": "2026-11-17",
       "summary": "TWCA: OCSP responses with revocationReason unspecified (0)",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-11] [ca-compliance] [ocsp-failure]"
+      "whiteboard": "[ca-compliance] [ocsp-failure]"
     }
   ],
   "Deutsche Telekom Security GmbH": [
@@ -10037,14 +10044,14 @@
       "filed": "2026-10-26",
       "summary": "FNMT: OCSP Responder Certificate Profile Non-Compliance",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-11] [ca-compliance] [policy-failure] [ocsp-failure]"
+      "whiteboard": "[ca-compliance] [policy-failure] [ocsp-failure]"
     },
     {
       "id": 2093629,
       "filed": "2026-11-16",
       "summary": "FNMT: AIA CA Issuer field pointing to PEM encoded cert",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-11] [ca-compliance] [policy-failure]"
+      "whiteboard": "[ca-compliance] [policy-failure]"
     }
   ],
   "Google Trust Services LLC": [
@@ -11363,7 +11370,7 @@
       "filed": "2026-11-23",
       "summary": "SSL.com: Certificate serial numbers generated from time-seeded PRNG with insufficient entropy",
       "self_reported": true,
-      "whiteboard": "[ca-compliance]"
+      "whiteboard": "[close on 2026-12-18] [ca-compliance]"
     },
     {
       "id": 2104147,
@@ -12587,7 +12594,7 @@
       "filed": "2026-11-30",
       "summary": "SHECA: two cross-certificates revoked on 2026-02-06 are absent from the UCA Global G2 Root CRL",
       "self_reported": false,
-      "whiteboard": "[ca-compliance] [crl-failure] [external]"
+      "whiteboard": "[ca-compliance] [crl-failure] [external] Next update 2026-12-31"
     },
     {
       "id": 2100820,
@@ -12961,14 +12968,14 @@
       "filed": "2026-10-18",
       "summary": "TrustAsia: CAA Mis-Issuance",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-10] [ca-compliance] [dv-misissuance]"
+      "whiteboard": "[ca-compliance] [dv-misissuance]"
     },
     {
       "id": 2085366,
       "filed": "2026-10-23",
       "summary": "TrustAsia: Premature Removal of CRL Entries",
       "self_reported": true,
-      "whiteboard": "[close on 2026-12-10] [ca-compliance] [crl-failure]"
+      "whiteboard": "[ca-compliance] [crl-failure]"
     }
   ],
   "PostSignum": [

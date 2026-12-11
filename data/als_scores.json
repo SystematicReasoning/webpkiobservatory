@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:29:49.729333+00:00",
+  "generated_at": "2026-12-11T23:24:53.984323+00:00",
   "methodology": "paper/loop-failure/loop-failure-v1.tex",
   "parameters": {
     "min_bugs": 2,
@@ -2857,8 +2857,8 @@
       "population": "active",
       "distrust_event": null,
       "signals": {
-        "n": 44,
-        "n_orig": 44,
+        "n": 45,
+        "n_orig": 45,
         "batches_collapsed": 0,
         "low_confidence": false,
         "years": [
@@ -2866,9 +2866,9 @@
           2026
         ],
         "years_active": 9,
-        "self_pct": 59.1,
-        "n_chronic": 3,
-        "n_solo_chronic": 3,
+        "self_pct": 57.8,
+        "n_chronic": 4,
+        "n_solo_chronic": 4,
         "chronic_classes": {
           "ov-misissuance": [
             2017,
@@ -2881,6 +2881,11 @@
           "disclosure-failure": [
             2018,
             2019,
+            2026
+          ],
+          "leaf-revocation-delay": [
+            2019,
+            2021,
             2026
           ],
           "policy-failure": [
@@ -2901,6 +2906,11 @@
             2019,
             2026
           ],
+          "leaf-revocation-delay": [
+            2019,
+            2021,
+            2026
+          ],
           "policy-failure": [
             2021,
             2022,
@@ -2918,13 +2928,18 @@
             "eco_age": 1,
             "weight": 1.05
           },
+          "leaf-revocation-delay": {
+            "prior_cas": 3,
+            "eco_age": 1,
+            "weight": 1.019
+          },
           "policy-failure": {
             "prior_cas": 10,
             "eco_age": 4,
             "weight": 1.25
           }
         },
-        "avg_knowledge_weight": 1.113,
+        "avg_knowledge_weight": 1.089,
         "n_broken_promise": 2,
         "broken_promise_classes": [
           "disclosure-failure",
@@ -2932,33 +2947,33 @@
         ],
         "n_closed_loop": 0,
         "closed_loop_classes": [],
-        "gov_frac": 0.273,
-        "accel": 1.4,
-        "year_density": 4.89,
-        "chronic_span_avg": 4.0,
-        "severity_score": 0.2173,
-        "recency_score": 0.3906,
+        "gov_frac": 0.267,
+        "accel": 1.45,
+        "year_density": 5.0,
+        "chronic_span_avg": 3.75,
+        "severity_score": 0.2153,
+        "recency_score": 0.3702,
         "recent_ap_rate": 0.0,
-        "n_recent": 12,
+        "n_recent": 13,
         "n_sev5": 4
       },
       "scores": {
-        "total": 54.4,
-        "mode_A": 23.1,
-        "mode_B": 50.7,
-        "accel_boost": 3.7,
+        "total": 63.1,
+        "mode_A": 24.1,
+        "mode_B": 59.1,
+        "accel_boost": 4.1,
         "dominant_mode": "B",
         "threshold": 48,
         "flagged": true,
-        "n_solo_chronic": 3,
+        "n_solo_chronic": 4,
         "solo_ratio": 1.0,
         "ecosystem_factor": 1.0,
-        "avg_knowledge_weight": 1.113,
+        "avg_knowledge_weight": 1.089,
         "n_broken_promise": 2,
         "n_closed_loop": 0,
         "broken_boost": 1.0,
-        "severity_amp": 1.217,
-        "recency_amp": 1.391,
+        "severity_amp": 1.215,
+        "recency_amp": 1.37,
         "gap_level": "—",
         "staleness": "—",
         "audit_quality": null,
@@ -5016,9 +5031,9 @@
         "year_density": 2.83,
         "chronic_span_avg": 3.0,
         "severity_score": 0.1765,
-        "recency_score": 0.1042,
+        "recency_score": 0.0625,
         "recent_ap_rate": 0.0,
-        "n_recent": 3,
+        "n_recent": 1,
         "n_sev5": 1
       },
       "scores": {
@@ -5037,7 +5052,7 @@
         "n_closed_loop": 0,
         "broken_boost": 1.0,
         "severity_amp": 1.176,
-        "recency_amp": 1.104,
+        "recency_amp": 1.062,
         "gap_level": "unknown",
         "staleness": "stale",
         "audit_quality": null,
@@ -5821,13 +5836,13 @@
         "year_density": 6.83,
         "chronic_span_avg": 3.17,
         "severity_score": 0.1768,
-        "recency_score": 0.1938,
-        "recent_ap_rate": 0.05,
-        "n_recent": 20,
+        "recency_score": 0.1908,
+        "recent_ap_rate": 0.0526,
+        "n_recent": 19,
         "n_sev5": 1
       },
       "scores": {
-        "total": 93.1,
+        "total": 93.0,
         "mode_A": 34.0,
         "mode_B": 83.5,
         "accel_boost": 9.6,
@@ -5842,7 +5857,7 @@
         "n_closed_loop": 0,
         "broken_boost": 1.0,
         "severity_amp": 1.177,
-        "recency_amp": 1.194,
+        "recency_amp": 1.191,
         "gap_level": "high",
         "staleness": "aging",
         "audit_quality": 78.1,
