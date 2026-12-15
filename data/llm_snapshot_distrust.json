@@ -1,7 +1,7 @@
 {
   "$schema": "https://webpki.systematicreasoning.com/schema.json",
   "version": "1.0.0",
-  "generatedAt": "2026-12-13T21:31:28.344138+00:00",
+  "generatedAt": "2026-12-15T01:08:11.595373+00:00",
   "snapshotUrl": "https://webpki.systematicreasoning.com/llm_snapshot.json",
   "note": "Sliced subset of llm_snapshot.json. Fetch the full snapshot for complete data.",
   "distrustEvents": [
@@ -922,7 +922,7 @@
     "responseDrivenPct": 73
   },
   "incidents": {
-    "total": 1848,
+    "total": 1852,
     "caCount": 55,
     "years": [
       {
@@ -975,16 +975,16 @@
       },
       {
         "year": 2026,
-        "count": 486
+        "count": 490
       }
     ],
     "perCA": [
       {
         "ca": "DigiCert",
         "id": "digicert",
-        "count": 200,
+        "count": 201,
         "selfReported": 106,
-        "externallyReported": 94,
+        "externallyReported": 95,
         "selfReportPct": 53,
         "ppm": 0.145,
         "trusted": true
@@ -992,9 +992,9 @@
       {
         "ca": "Sectigo",
         "id": "sectigo",
-        "count": 130,
+        "count": 131,
         "selfReported": 85,
-        "externallyReported": 45,
+        "externallyReported": 46,
         "selfReportPct": 65,
         "ppm": 0.087,
         "trusted": true
@@ -1290,6 +1290,16 @@
         "trusted": true
       },
       {
+        "ca": "Microsec Ltd.",
+        "id": "microsec-ltd",
+        "count": 20,
+        "selfReported": 13,
+        "externallyReported": 7,
+        "selfReportPct": 65,
+        "ppm": 1534.919,
+        "trusted": true
+      },
+      {
         "ca": "Amazon Trust Services",
         "id": "amazon-trust-services",
         "count": 20,
@@ -1308,16 +1318,6 @@
         "selfReportPct": 40,
         "ppm": null,
         "trusted": false
-      },
-      {
-        "ca": "Microsec Ltd.",
-        "id": "microsec-ltd",
-        "count": 19,
-        "selfReported": 13,
-        "externallyReported": 6,
-        "selfReportPct": 68,
-        "ppm": 1458.173,
-        "trusted": true
       },
       {
         "ca": "Buypass",
@@ -1510,6 +1510,16 @@
         "trusted": true
       },
       {
+        "ca": "OISTE",
+        "id": "oiste",
+        "count": 3,
+        "selfReported": 2,
+        "externallyReported": 1,
+        "selfReportPct": 67,
+        "ppm": 463.679,
+        "trusted": true
+      },
+      {
         "ca": "SK ID Solutions AS",
         "id": "sk-id-solutions-as",
         "count": 2,
@@ -1518,16 +1528,6 @@
         "selfReportPct": 0,
         "ppm": null,
         "trusted": false
-      },
-      {
-        "ca": "OISTE",
-        "id": "oiste",
-        "count": 2,
-        "selfReported": 2,
-        "externallyReported": 0,
-        "selfReportPct": 100,
-        "ppm": 309.119,
-        "trusted": true
       }
     ],
     "classification": {
@@ -1848,6 +1848,13 @@
         "validation": 0
       },
       {
+        "ca": "Microsec Ltd.",
+        "misissuance": 10,
+        "revocation": 3,
+        "governance": 5,
+        "validation": 0
+      },
+      {
         "ca": "Amazon Trust Services",
         "misissuance": 5,
         "revocation": 2,
@@ -1860,13 +1867,6 @@
         "revocation": 4,
         "governance": 8,
         "validation": 1
-      },
-      {
-        "ca": "Microsec Ltd.",
-        "misissuance": 10,
-        "revocation": 3,
-        "governance": 5,
-        "validation": 0
       },
       {
         "ca": "Buypass",
@@ -2002,15 +2002,15 @@
         "validation": 0
       },
       {
-        "ca": "SK ID Solutions AS",
-        "misissuance": 1,
+        "ca": "OISTE",
+        "misissuance": 0,
         "revocation": 0,
         "governance": 1,
         "validation": 0
       },
       {
-        "ca": "OISTE",
-        "misissuance": 0,
+        "ca": "SK ID Solutions AS",
+        "misissuance": 1,
         "revocation": 0,
         "governance": 1,
         "validation": 0
@@ -2052,7 +2052,7 @@
       "external": 41,
       "ca-revocation-delay": 36,
       "audit-delay": 20,
-      "ca-infosharing": 11,
+      "ca-infosharing": 15,
       "covid-19": 7,
       "disclosure failure": 7,
       "close on 2026-11-20": 7,
@@ -2062,9 +2062,8 @@
       "ca-investigation": 3,
       "remediation-accepted": 3,
       "cs-misissuance": 3,
-      "close on 2026-12-14": 3,
+      "close on 2026-12-21": 3,
       "ca compliance": 2,
-      "close on 2026-12-13": 2,
       "__-misissuance": 2,
       "close on 2026-12-18": 2,
       "iv-misissuance": 1,
@@ -2081,6 +2080,7 @@
       "close on 2026-12-16": 1,
       "close on 2026-12-17": 1,
       "close on 2026-11-19": 1,
+      "close on 2026-12-14": 1,
       "_-misissuance": 1,
       "close as INVALID on 2026-12-17": 1
     }
