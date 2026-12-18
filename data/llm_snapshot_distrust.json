@@ -1,7 +1,7 @@
 {
   "$schema": "https://webpki.systematicreasoning.com/schema.json",
   "version": "1.0.0",
-  "generatedAt": "2026-12-17T12:57:57.380560+00:00",
+  "generatedAt": "2026-12-18T12:35:04.413687+00:00",
   "snapshotUrl": "https://webpki.systematicreasoning.com/llm_snapshot.json",
   "note": "Sliced subset of llm_snapshot.json. Fetch the full snapshot for complete data.",
   "distrustEvents": [
@@ -922,7 +922,7 @@
     "responseDrivenPct": 73
   },
   "incidents": {
-    "total": 1852,
+    "total": 1853,
     "caCount": 55,
     "years": [
       {
@@ -975,7 +975,7 @@
       },
       {
         "year": 2026,
-        "count": 490
+        "count": 491
       }
     ],
     "perCA": [
@@ -1040,6 +1040,16 @@
         "trusted": true
       },
       {
+        "ca": "GoDaddy",
+        "id": "godaddy",
+        "count": 55,
+        "selfReported": 35,
+        "externallyReported": 20,
+        "selfReportPct": 64,
+        "ppm": 0.096,
+        "trusted": true
+      },
+      {
         "ca": "Government of The Netherlands, PKIoverheid (Logius)",
         "id": "government-of-the-netherlands-pkioverheid-logius",
         "count": 55,
@@ -1057,16 +1067,6 @@
         "externallyReported": 27,
         "selfReportPct": 51,
         "ppm": 0.135,
-        "trusted": true
-      },
-      {
-        "ca": "GoDaddy",
-        "id": "godaddy",
-        "count": 54,
-        "selfReported": 34,
-        "externallyReported": 20,
-        "selfReportPct": 63,
-        "ppm": 0.095,
         "trusted": true
       },
       {
@@ -1673,6 +1673,13 @@
         "validation": 4
       },
       {
+        "ca": "GoDaddy",
+        "misissuance": 15,
+        "revocation": 20,
+        "governance": 11,
+        "validation": 8
+      },
+      {
         "ca": "Government of The Netherlands, PKIoverheid (Logius)",
         "misissuance": 7,
         "revocation": 3,
@@ -1685,13 +1692,6 @@
         "revocation": 10,
         "governance": 31,
         "validation": 0
-      },
-      {
-        "ca": "GoDaddy",
-        "misissuance": 15,
-        "revocation": 20,
-        "governance": 11,
-        "validation": 8
       },
       {
         "ca": "Netlock",
@@ -2035,11 +2035,11 @@
       }
     ],
     "whiteboardTags": {
-      "ca-compliance": 1803,
+      "ca-compliance": 1804,
       "ov-misissuance": 346,
       "policy-failure": 275,
       "ev-misissuance": 198,
-      "ocsp-failure": 173,
+      "ocsp-failure": 172,
       "disclosure-failure": 169,
       "dv-misissuance": 135,
       "crl-failure": 130,
@@ -2068,6 +2068,7 @@
       "close as INCOMPLETE on 2026-12-22": 2,
       "__-misissuance": 2,
       "close on 2026-12-18": 2,
+      "close on 2026-12-24": 2,
       "iv-misissuance": 1,
       "ca-informational": 1,
       "close on 2025-06-03": 1,
@@ -2080,11 +2081,8 @@
       "close as INVALID on 2026-09-30": 1,
       "close on 2026-12-23": 1,
       "close on 2026-11-06": 1,
-      "close on 2026-12-16": 1,
-      "close on 2026-12-17": 1,
       "close on 2026-11-19": 1,
-      "_-misissuance": 1,
-      "close as INVALID on 2026-12-17": 1
+      "_-misissuance": 1
     }
   }
 }

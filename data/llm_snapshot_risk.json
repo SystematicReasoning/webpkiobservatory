@@ -1,7 +1,7 @@
 {
   "$schema": "https://webpki.systematicreasoning.com/schema.json",
   "version": "1.0.0",
-  "generatedAt": "2026-12-17T12:57:57.380560+00:00",
+  "generatedAt": "2026-12-18T12:35:04.413687+00:00",
   "snapshotUrl": "https://webpki.systematicreasoning.com/llm_snapshot.json",
   "note": "Sliced subset of llm_snapshot.json. Fetch the full snapshot for complete data.",
   "geography": [
@@ -3102,7 +3102,7 @@
       "keyBits": 384,
       "sigHash": "SHA-384",
       "curve": "P-384",
-      "stores": "SA",
+      "stores": "S",
       "validFrom": "2018.02.18",
       "validTo": "2043.02.18",
       "tls": true,
@@ -3153,7 +3153,7 @@
       "keyBits": 2048,
       "sigHash": "SHA-256",
       "curve": null,
-      "stores": "MCSA",
+      "stores": "MCS",
       "validFrom": "2018.02.18",
       "validTo": "2043.02.18",
       "tls": true,
@@ -3386,19 +3386,19 @@
     {
       "name": "GlobalSign",
       "caOwner": "GlobalSign nv-sa",
-      "sha256": "179FBC148A3DD00FD24EA13458CC43BFA7F59C8182D783A513F6EBEC100C8924",
-      "keyFamily": "ECC",
-      "keyBits": 384,
+      "sha256": "2CABEAFE37D06CA22ABA7391C0033D25982952C453647349763A3AB5AD6CCF69",
+      "keyFamily": "RSA",
+      "keyBits": 4096,
       "sigHash": "SHA-384",
-      "curve": "P-384",
+      "curve": null,
       "stores": "MCSA",
-      "validFrom": "2012.11.13",
-      "validTo": "2038.01.19",
+      "validFrom": "2014.12.10",
+      "validTo": "2034.12.10",
       "tls": true,
       "ev": true,
       "smime": true,
       "codeSigning": false,
-      "crtshUrl": "https://crt.sh/?q=179FBC148A3DD00FD24EA13458CC43BFA7F59C8182D783A513F6EBEC100C8924"
+      "crtshUrl": "https://crt.sh/?q=2CABEAFE37D06CA22ABA7391C0033D25982952C453647349763A3AB5AD6CCF69"
     },
     {
       "name": "GlobalSign",
@@ -3420,19 +3420,19 @@
     {
       "name": "GlobalSign",
       "caOwner": "GlobalSign nv-sa",
-      "sha256": "2CABEAFE37D06CA22ABA7391C0033D25982952C453647349763A3AB5AD6CCF69",
-      "keyFamily": "RSA",
-      "keyBits": 4096,
+      "sha256": "179FBC148A3DD00FD24EA13458CC43BFA7F59C8182D783A513F6EBEC100C8924",
+      "keyFamily": "ECC",
+      "keyBits": 384,
       "sigHash": "SHA-384",
-      "curve": null,
+      "curve": "P-384",
       "stores": "MCSA",
-      "validFrom": "2014.12.10",
-      "validTo": "2034.12.10",
+      "validFrom": "2012.11.13",
+      "validTo": "2038.01.19",
       "tls": true,
       "ev": true,
       "smime": true,
       "codeSigning": false,
-      "crtshUrl": "https://crt.sh/?q=2CABEAFE37D06CA22ABA7391C0033D25982952C453647349763A3AB5AD6CCF69"
+      "crtshUrl": "https://crt.sh/?q=179FBC148A3DD00FD24EA13458CC43BFA7F59C8182D783A513F6EBEC100C8924"
     },
     {
       "name": "GlobalSign Client Authentication Root E45",
@@ -3760,23 +3760,6 @@
     {
       "name": "GlobalSign",
       "caOwner": "Google Trust Services LLC",
-      "sha256": "B085D70B964F191A73E4AF0D54AE7A0E07AAFDAF9B71DD0862138AB7325A24A2",
-      "keyFamily": "ECC",
-      "keyBits": 256,
-      "sigHash": "SHA-256",
-      "curve": "P-256",
-      "stores": "MCSA",
-      "validFrom": "2012.11.13",
-      "validTo": "2038.01.19",
-      "tls": true,
-      "ev": false,
-      "smime": true,
-      "codeSigning": false,
-      "crtshUrl": "https://crt.sh/?q=B085D70B964F191A73E4AF0D54AE7A0E07AAFDAF9B71DD0862138AB7325A24A2"
-    },
-    {
-      "name": "GlobalSign",
-      "caOwner": "Google Trust Services LLC",
       "sha256": "BEC94911C2955676DB6C0A550986D76E3BA005667C442C9762B4FBB773DE228C",
       "keyFamily": "ECC",
       "keyBits": 256,
@@ -3790,6 +3773,23 @@
       "smime": true,
       "codeSigning": false,
       "crtshUrl": "https://crt.sh/?q=BEC94911C2955676DB6C0A550986D76E3BA005667C442C9762B4FBB773DE228C"
+    },
+    {
+      "name": "GlobalSign",
+      "caOwner": "Google Trust Services LLC",
+      "sha256": "B085D70B964F191A73E4AF0D54AE7A0E07AAFDAF9B71DD0862138AB7325A24A2",
+      "keyFamily": "ECC",
+      "keyBits": 256,
+      "sigHash": "SHA-256",
+      "curve": "P-256",
+      "stores": "MCSA",
+      "validFrom": "2012.11.13",
+      "validTo": "2038.01.19",
+      "tls": true,
+      "ev": false,
+      "smime": true,
+      "codeSigning": false,
+      "crtshUrl": "https://crt.sh/?q=B085D70B964F191A73E4AF0D54AE7A0E07AAFDAF9B71DD0862138AB7325A24A2"
     },
     {
       "name": "GTS Root R1",
@@ -3862,23 +3862,6 @@
     {
       "name": "GTS Root R3",
       "caOwner": "Google Trust Services LLC",
-      "sha256": "15D5B8774619EA7D54CE1CA6D0B0C403E037A917F131E8A04E1E6B7A71BABCE5",
-      "keyFamily": "ECC",
-      "keyBits": 384,
-      "sigHash": "SHA-384",
-      "curve": "P-384",
-      "stores": "S",
-      "validFrom": "2016.06.22",
-      "validTo": "2036.06.22",
-      "tls": true,
-      "ev": false,
-      "smime": true,
-      "codeSigning": false,
-      "crtshUrl": "https://crt.sh/?q=15D5B8774619EA7D54CE1CA6D0B0C403E037A917F131E8A04E1E6B7A71BABCE5"
-    },
-    {
-      "name": "GTS Root R3",
-      "caOwner": "Google Trust Services LLC",
       "sha256": "34D8A73EE208D9BCDB0D956520934B4E40E69482596E8B6F73C8426B010A6F48",
       "keyFamily": "ECC",
       "keyBits": 384,
@@ -3894,9 +3877,9 @@
       "crtshUrl": "https://crt.sh/?q=34D8A73EE208D9BCDB0D956520934B4E40E69482596E8B6F73C8426B010A6F48"
     },
     {
-      "name": "GTS Root R4",
+      "name": "GTS Root R3",
       "caOwner": "Google Trust Services LLC",
-      "sha256": "71CCA5391F9E794B04802530B363E121DA8A3043BB26662FEA4DCA7FC951A4BD",
+      "sha256": "15D5B8774619EA7D54CE1CA6D0B0C403E037A917F131E8A04E1E6B7A71BABCE5",
       "keyFamily": "ECC",
       "keyBits": 384,
       "sigHash": "SHA-384",
@@ -3908,7 +3891,7 @@
       "ev": false,
       "smime": true,
       "codeSigning": false,
-      "crtshUrl": "https://crt.sh/?q=71CCA5391F9E794B04802530B363E121DA8A3043BB26662FEA4DCA7FC951A4BD"
+      "crtshUrl": "https://crt.sh/?q=15D5B8774619EA7D54CE1CA6D0B0C403E037A917F131E8A04E1E6B7A71BABCE5"
     },
     {
       "name": "GTS Root R4",
@@ -3926,6 +3909,23 @@
       "smime": true,
       "codeSigning": false,
       "crtshUrl": "https://crt.sh/?q=349DFA4058C5E263123B398AE795573C4E1313C83FE68F93556CD5E8031B3C7D"
+    },
+    {
+      "name": "GTS Root R4",
+      "caOwner": "Google Trust Services LLC",
+      "sha256": "71CCA5391F9E794B04802530B363E121DA8A3043BB26662FEA4DCA7FC951A4BD",
+      "keyFamily": "ECC",
+      "keyBits": 384,
+      "sigHash": "SHA-384",
+      "curve": "P-384",
+      "stores": "S",
+      "validFrom": "2016.06.22",
+      "validTo": "2036.06.22",
+      "tls": true,
+      "ev": false,
+      "smime": true,
+      "codeSigning": false,
+      "crtshUrl": "https://crt.sh/?q=71CCA5391F9E794B04802530B363E121DA8A3043BB26662FEA4DCA7FC951A4BD"
     },
     {
       "name": "Autoridade Certificadora Raiz Brasileira v10",
@@ -4950,23 +4950,6 @@
     {
       "name": "Notarius Root Certificate Authority",
       "caOwner": "Notarius",
-      "sha256": "C7B8948FECCAACE5B509A343F38D0301D07901885604B3F267270E1EBBEF0FE7",
-      "keyFamily": "RSA",
-      "keyBits": 4096,
-      "sigHash": "SHA-256",
-      "curve": null,
-      "stores": "S",
-      "validFrom": "2014.12.17",
-      "validTo": "2034.12.17",
-      "tls": false,
-      "ev": false,
-      "smime": false,
-      "codeSigning": false,
-      "crtshUrl": "https://crt.sh/?q=C7B8948FECCAACE5B509A343F38D0301D07901885604B3F267270E1EBBEF0FE7"
-    },
-    {
-      "name": "Notarius Root Certificate Authority",
-      "caOwner": "Notarius",
       "sha256": "AAA15BDDB1C924AD7A7F22F89E5CD3E2C61407A064E011B7CF4CB618716449A4",
       "keyFamily": "RSA",
       "keyBits": 4096,
@@ -4980,6 +4963,23 @@
       "smime": false,
       "codeSigning": false,
       "crtshUrl": "https://crt.sh/?q=AAA15BDDB1C924AD7A7F22F89E5CD3E2C61407A064E011B7CF4CB618716449A4"
+    },
+    {
+      "name": "Notarius Root Certificate Authority",
+      "caOwner": "Notarius",
+      "sha256": "C7B8948FECCAACE5B509A343F38D0301D07901885604B3F267270E1EBBEF0FE7",
+      "keyFamily": "RSA",
+      "keyBits": 4096,
+      "sigHash": "SHA-256",
+      "curve": null,
+      "stores": "S",
+      "validFrom": "2014.12.17",
+      "validTo": "2034.12.17",
+      "tls": false,
+      "ev": false,
+      "smime": false,
+      "codeSigning": false,
+      "crtshUrl": "https://crt.sh/?q=C7B8948FECCAACE5B509A343F38D0301D07901885604B3F267270E1EBBEF0FE7"
     },
     {
       "name": "OISTE Client Root ECC G1",
@@ -5273,23 +5273,6 @@
     {
       "name": "COMODO Certification Authority",
       "caOwner": "Sectigo",
-      "sha256": "0C2CD63DF7806FA399EDE809116B575BF87989F06518F9808C860503178BAF66",
-      "keyFamily": "RSA",
-      "keyBits": 2048,
-      "sigHash": "SHA-1",
-      "curve": null,
-      "stores": "MA",
-      "validFrom": "2006.12.01",
-      "validTo": "2029.12.31",
-      "tls": true,
-      "ev": true,
-      "smime": true,
-      "codeSigning": false,
-      "crtshUrl": "https://crt.sh/?q=0C2CD63DF7806FA399EDE809116B575BF87989F06518F9808C860503178BAF66"
-    },
-    {
-      "name": "COMODO Certification Authority",
-      "caOwner": "Sectigo",
       "sha256": "1A0D20445DE5BA1862D19EF880858CBCE50102B36E8F0A040C3C69E74522FE6E",
       "keyFamily": "RSA",
       "keyBits": 2048,
@@ -5303,6 +5286,23 @@
       "smime": true,
       "codeSigning": true,
       "crtshUrl": "https://crt.sh/?q=1A0D20445DE5BA1862D19EF880858CBCE50102B36E8F0A040C3C69E74522FE6E"
+    },
+    {
+      "name": "COMODO Certification Authority",
+      "caOwner": "Sectigo",
+      "sha256": "0C2CD63DF7806FA399EDE809116B575BF87989F06518F9808C860503178BAF66",
+      "keyFamily": "RSA",
+      "keyBits": 2048,
+      "sigHash": "SHA-1",
+      "curve": null,
+      "stores": "MA",
+      "validFrom": "2006.12.01",
+      "validTo": "2029.12.31",
+      "tls": true,
+      "ev": true,
+      "smime": true,
+      "codeSigning": false,
+      "crtshUrl": "https://crt.sh/?q=0C2CD63DF7806FA399EDE809116B575BF87989F06518F9808C860503178BAF66"
     },
     {
       "name": "COMODO ECC Certification Authority",
