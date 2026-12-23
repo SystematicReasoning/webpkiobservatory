@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:03:16.606667+00:00",
+  "generated_at": "2026-12-23T13:39:34.718361+00:00",
   "methodology": "Similarity scored on: chronic class overlap (Jaccard, 35pts), dominant mode match (15pts), n_chronic magnitude (15pts), self-report rate (15pts), acceleration direction (10pts), years active (10pts). Min similarity score 10 to appear.",
   "n_active_with_comparables": 43,
   "n_distrusted_profiles": 15,
@@ -544,7 +544,7 @@
         "similarity_reasons": [
           "shared chronic classes: ev-misissuance, leaf-revocation-delay, ocsp-failure",
           "same failure mode (B)",
-          "similar detection posture (66% vs 83%)"
+          "similar detection posture (67% vs 83%)"
         ],
         "comparable_n_chronic": 4,
         "comparable_als": 62.1
@@ -559,7 +559,7 @@
           "similarity_reasons": [
             "shared chronic classes: ev-misissuance, leaf-revocation-delay, ocsp-failure",
             "same failure mode (B)",
-            "similar detection posture (66% vs 83%)"
+            "similar detection posture (67% vs 83%)"
           ],
           "comparable_n_chronic": 4,
           "comparable_als": 62.1
@@ -569,11 +569,11 @@
           "distrust_pathway": "gradual",
           "distrust_posture": "negligent_noncompliance",
           "distrust_last_year": 2021,
-          "similarity_score": 54.8,
+          "similarity_score": 54.7,
           "similarity_reasons": [
             "shared chronic classes: ev-misissuance, ov-misissuance",
             "same failure mode (B)",
-            "similar detection posture (66% vs 48%)",
+            "similar detection posture (67% vs 48%)",
             "accelerating"
           ],
           "comparable_n_chronic": 4,
@@ -919,6 +919,72 @@
       ]
     },
     {
+      "ca": "GoDaddy",
+      "als_total": 71.1,
+      "n_chronic": 7,
+      "n_solo_chronic": 7,
+      "dominant_mode": "B",
+      "best_comparable": {
+        "comparable_ca": "Camerfirma",
+        "distrust_pathway": "gradual",
+        "distrust_posture": "negligent_noncompliance",
+        "distrust_last_year": 2021,
+        "similarity_score": 58.4,
+        "similarity_reasons": [
+          "shared chronic classes: ev-misissuance, ov-misissuance",
+          "same failure mode (B)",
+          "similar detection posture (64% vs 48%)",
+          "accelerating"
+        ],
+        "comparable_n_chronic": 4,
+        "comparable_als": 63.8
+      },
+      "top_comparables": [
+        {
+          "comparable_ca": "Camerfirma",
+          "distrust_pathway": "gradual",
+          "distrust_posture": "negligent_noncompliance",
+          "distrust_last_year": 2021,
+          "similarity_score": 58.4,
+          "similarity_reasons": [
+            "shared chronic classes: ev-misissuance, ov-misissuance",
+            "same failure mode (B)",
+            "similar detection posture (64% vs 48%)",
+            "accelerating"
+          ],
+          "comparable_n_chronic": 4,
+          "comparable_als": 63.8
+        },
+        {
+          "comparable_ca": "Entrust",
+          "distrust_pathway": "gradual",
+          "distrust_posture": "argumentative_noncompliance",
+          "distrust_last_year": 2026,
+          "similarity_score": 57.9,
+          "similarity_reasons": [
+            "shared chronic classes: ev-misissuance, leaf-revocation-delay, ov-misissuance",
+            "same failure mode (B)",
+            "similar detection posture (64% vs 83%)"
+          ],
+          "comparable_n_chronic": 4,
+          "comparable_als": 62.1
+        },
+        {
+          "comparable_ca": "E-Tugra",
+          "distrust_pathway": "triggered",
+          "distrust_posture": "demonstrated_incompetence",
+          "distrust_last_year": 2022,
+          "similarity_score": 37.4,
+          "similarity_reasons": [
+            "shared chronic classes: ov-misissuance",
+            "same failure mode (B)"
+          ],
+          "comparable_n_chronic": 1,
+          "comparable_als": 29.5
+        }
+      ]
+    },
+    {
       "ca": "DigiCert",
       "als_total": 71.0,
       "n_chronic": 12,
@@ -975,72 +1041,6 @@
             "shared chronic classes: ov-misissuance",
             "same failure mode (B)",
             "similar detection posture (54% vs 36%)"
-          ],
-          "comparable_n_chronic": 1,
-          "comparable_als": 29.5
-        }
-      ]
-    },
-    {
-      "ca": "GoDaddy",
-      "als_total": 70.9,
-      "n_chronic": 7,
-      "n_solo_chronic": 7,
-      "dominant_mode": "B",
-      "best_comparable": {
-        "comparable_ca": "Camerfirma",
-        "distrust_pathway": "gradual",
-        "distrust_posture": "negligent_noncompliance",
-        "distrust_last_year": 2021,
-        "similarity_score": 58.5,
-        "similarity_reasons": [
-          "shared chronic classes: ev-misissuance, ov-misissuance",
-          "same failure mode (B)",
-          "similar detection posture (64% vs 48%)",
-          "accelerating"
-        ],
-        "comparable_n_chronic": 4,
-        "comparable_als": 63.8
-      },
-      "top_comparables": [
-        {
-          "comparable_ca": "Camerfirma",
-          "distrust_pathway": "gradual",
-          "distrust_posture": "negligent_noncompliance",
-          "distrust_last_year": 2021,
-          "similarity_score": 58.5,
-          "similarity_reasons": [
-            "shared chronic classes: ev-misissuance, ov-misissuance",
-            "same failure mode (B)",
-            "similar detection posture (64% vs 48%)",
-            "accelerating"
-          ],
-          "comparable_n_chronic": 4,
-          "comparable_als": 63.8
-        },
-        {
-          "comparable_ca": "Entrust",
-          "distrust_pathway": "gradual",
-          "distrust_posture": "argumentative_noncompliance",
-          "distrust_last_year": 2026,
-          "similarity_score": 57.8,
-          "similarity_reasons": [
-            "shared chronic classes: ev-misissuance, leaf-revocation-delay, ov-misissuance",
-            "same failure mode (B)",
-            "similar detection posture (64% vs 83%)"
-          ],
-          "comparable_n_chronic": 4,
-          "comparable_als": 62.1
-        },
-        {
-          "comparable_ca": "E-Tugra",
-          "distrust_pathway": "triggered",
-          "distrust_posture": "demonstrated_incompetence",
-          "distrust_last_year": 2022,
-          "similarity_score": 37.5,
-          "similarity_reasons": [
-            "shared chronic classes: ov-misissuance",
-            "same failure mode (B)"
           ],
           "comparable_n_chronic": 1,
           "comparable_als": 29.5
@@ -1960,7 +1960,7 @@
     },
     {
       "ca": "Government of The Netherlands, PKIoverheid (Logius)",
-      "als_total": 43.9,
+      "als_total": 44.6,
       "n_chronic": 3,
       "n_solo_chronic": 2,
       "dominant_mode": "B",
